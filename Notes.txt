@@ -1,0 +1,5 @@
+STEP 1 : Create Project Using :
+npx create-react-app weather-app
+cd weather-app
+npm start
+ 
