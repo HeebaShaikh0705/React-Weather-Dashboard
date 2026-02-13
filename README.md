@@ -1,4 +1,4 @@
-# 🌤️ Weather Dashboard (React + Vite)
+# 🌤️ Weather Dashboard (React + JavaScript)
 
 A simple Weather Dashboard built using **React (Vite)** and **WeatherAPI**.  
 You can search for any city and see the current weather details.
